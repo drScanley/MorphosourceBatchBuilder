@@ -1,0 +1,30 @@
+Package: MorphosourceBatchBuilder
+Title: Generate MorphoSource Batch Upload Manifests from CT Scanner Metadata
+Version: 0.1.0
+Authors@R: person("Edward L.", "Stanley",
+                  email = "elstanley@ufl.edu",
+                  role  = c("aut", "cre"),
+                  comment = c(ORCID = "0000-0001-5257-037X"))
+Description: Extracts metadata from CT scanner log files (Phoenix .pca,
+    Nikon .xtekct, Bruker .log) and retrieves specimen data from the GBIF
+    API to generate formatted batch upload manifests for the MorphoSource
+    repository. Supports Uberon ontology lookups for anatomical part
+    annotation and produces a summary report of unmatched specimens.
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    rgbif (>= 3.7.0),
+    stringr (>= 1.5.0),
+    readr (>= 2.1.0),
+    openxlsx (>= 4.2.5),
+    jsonlite (>= 1.8.0),
+    utils
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+Config/testthat/edition: 3
+URL: https://github.com/drScanley/MorphosourceBatchBuilder
+BugReports: https://github.com/drScanley/MorphosourceBatchBuilder/issues
+Config/roxygen2/version: 8.0.0
