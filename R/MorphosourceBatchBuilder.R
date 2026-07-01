@@ -63,7 +63,7 @@ MSMetadataBatch <- function(
     DIRECTORY,
     Institution          = "UF",            # Darwin Core institution code
     CollectionCode       = "herp",          # Darwin Core collection code
-    Creator              = "Edward Stanley",# Data creator name(s)
+    Creator              = "USER",          # Data creator name(s)
     Scanning.system      = "Phoenix",       # Scanner brand: "Phoenix", "Nikon", or "Bruker"
     Delimiter            = "D1",            # Filename delimiter rule: "D1","D2","D3","D4"
     Name.system          = "3Part",         # Filename convention: "3Part" or "2Part"
@@ -74,8 +74,8 @@ MSMetadataBatch <- function(
     media_raw_or_derived = "derived",       # "raw" or "derived"
     exposure             = "Unreported",    # Exposure time for Nikon files
     similarity_threshold = 0.8,             # Uberon match confidence threshold (0-1)
-    include_uberon       = FALSE,            # Include Uberon ontology columns in output
-    include_gbif_id      = FALSE             # Include biological_specimen.gbif_id in output
+    include_uberon       = FALSE,           # Include Uberon ontology columns in output
+    include_gbif_id      = FALSE            # Include biological_specimen.gbif_id in output
 ) {
 
   # ── Delimiter regex ───────────────────────────────────────────────────────────
